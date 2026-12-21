@@ -28,7 +28,7 @@ window.CASA_CONFIG = {
 
   // --- Where requests go, and how people reach Raffa directly ---
   contactEmail: 'info@casa-schiedam.nl',
-  phone: '',                       // e.g. '+31 6 12 34 56 78' — leave '' to hide it
+  phone: '+31 6 39235223',         // e.g. '+31 6 12 34 56 78' — leave '' to hide it
   whatsapp: '',                    // e.g. '31612345678' (digits only) — leave '' to hide it
   instagram: 'casa_schiedam',
   showInstagram: false,            // hidden for now; set to true to show the Instagram links everywhere
